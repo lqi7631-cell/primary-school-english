@@ -1,5 +1,7 @@
 # 拼读专项练习
 
+> 系统课程已细化为 [S02 基础双向拼读](../steps/S02/README.md)、[S03 进阶双向拼读](../steps/S03/README.md) 及[音节专项](../steps/S03/syllable-practice.md)。本页仍作为辅助抽练样例。
+
 先复习 [8 周教程](../01-foundation/8-week-british-phonics.md) 的相关规则，再读未背过的例词。每组 3–5 分钟。下列为原创家庭练习。不要添加汉语谐音。
 
 ## 1. 短元音替换

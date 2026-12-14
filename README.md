@@ -14,8 +14,8 @@
 | 步骤 | 能力模块 | 建设状态 |
 |---|---|---|
 | S01 | 听音辨音、26 个大小写字母、字母常用发音、音标查阅启蒙 | 现有教程及 APK 初版，待按新关卡完成课程验收 |
-| S02 | 基础自然拼读、CVC 解码与听音拼写 | 有入门练习样例，待系统化 |
-| S03 | 进阶自然拼读、音节重音、短篇独立阅读 | 有入门练习样例，待系统化 |
+| S02 | [基础双向自然拼读](materials/steps/S02/README.md) | 8个递进单元、每日练法、词例与两套验收已设计，完整课件/应用待试学后建设 |
+| S03 | [进阶双向自然拼读](materials/steps/S03/README.md) · [音节划分与最大音节首原则](materials/steps/S03/syllable-practice.md) | 16个单元、读写练习、短篇与验收已设计，完整课件/应用待试学后建设 |
 | S04 | A1：生活主题与基础听说读写 | 有主题、句型样例，待开发 |
 | S05 | A2 入门：分级阅读、交流和语篇理解 | 待详细建设 |
 | S06 | A2 巩固：自主阅读、段落与叙事表达 | 有起步阅读样例，待系统化 |
@@ -36,7 +36,7 @@
 
 [拼读专项练习](materials/02-phonics/phonics-practice.md) · [主题词汇](materials/03-vocabulary/starter-themes.md) · [基础句型](materials/04-sentences/core-sentences.md) · [阅读写作样例](materials/05-reading-writing/starter-reading-writing.md) · [旧版基础检查](materials/06-review/review-checkpoints.md)。
 
-这些资源保持原样并归入对应步骤的素材池，不能据此认定后续阶段已经完成。详细课程、题库、音频、教材与应用扩展将按 S01–S10 的次序交付。
+这些资源归入对应步骤的素材池；新增 [双向拼读与拼写规律索引](materials/steps/phonics-reference.md)，服务 S02/S03。课程设计、完整资源建设、学生实际掌握是不同状态，不能据此认定阶段已经完成。详细课程、题库、音频、教材与应用扩展将按 S01–S10 的次序交付。
 
 ## 公开参考与内容边界
 
