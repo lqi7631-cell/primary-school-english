@@ -1,0 +1,1027 @@
+{
+  "sound_0": {
+    "input": "[[i:]]",
+    "label": "/iː/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_1": {
+    "input": "[[I]]",
+    "label": "/ɪ/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_2": {
+    "input": "[[E]]",
+    "label": "/e/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_3": {
+    "input": "[[a]]",
+    "label": "/æ/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_4": {
+    "input": "[[A:]]",
+    "label": "/ɑː/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_5": {
+    "input": "[[0]]",
+    "label": "/ɒ/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_6": {
+    "input": "[[O:]]",
+    "label": "/ɔː/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_7": {
+    "input": "[[U]]",
+    "label": "/ʊ/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_8": {
+    "input": "[[u:]]",
+    "label": "/uː/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_9": {
+    "input": "[[V]]",
+    "label": "/ʌ/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_10": {
+    "input": "[[3:]]",
+    "label": "/ɜː/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_11": {
+    "input": "[[@]]",
+    "label": "/ə/",
+    "voice": "en-gb"
+  },
+  "sound_12": {
+    "input": "[[eI]]",
+    "label": "/eɪ/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_13": {
+    "input": "[[aI]]",
+    "label": "/aɪ/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_14": {
+    "input": "[[OI]]",
+    "label": "/ɔɪ/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_15": {
+    "input": "[[oU]]",
+    "label": "/əʊ/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_16": {
+    "input": "[[aU]]",
+    "label": "/aʊ/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_17": {
+    "input": "[[i@]]",
+    "label": "/ɪə/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_18": {
+    "input": "[[e@]]",
+    "label": "/eə/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_19": {
+    "input": "[[U@]]",
+    "label": "/ʊə/",
+    "voice": "en-gb"
+  },
+  "sound_20": {
+    "input": "[[p]]",
+    "label": "/p/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_21": {
+    "input": "bag",
+    "label": "/b/（在 bag 中）",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_22": {
+    "input": "[[t]]",
+    "label": "/t/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_23": {
+    "input": "dog",
+    "label": "/d/（在 dog 中）",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_24": {
+    "input": "[[k]]",
+    "label": "/k/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_25": {
+    "input": "goat",
+    "label": "/ɡ/（在 goat 中）",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_26": {
+    "input": "[[f]]",
+    "label": "/f/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_27": {
+    "input": "[[v]]",
+    "label": "/v/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_28": {
+    "input": "[[s]]",
+    "label": "/s/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_29": {
+    "input": "[[z]]",
+    "label": "/z/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_30": {
+    "input": "[[T]]",
+    "label": "/θ/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_31": {
+    "input": "[[D]]",
+    "label": "/ð/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_32": {
+    "input": "[[S]]",
+    "label": "/ʃ/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_33": {
+    "input": "[[Z]]",
+    "label": "/ʒ/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_34": {
+    "input": "[[tS]]",
+    "label": "/tʃ/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_35": {
+    "input": "jam",
+    "label": "/dʒ/（在 jam 中）",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_36": {
+    "input": "[[h]]",
+    "label": "/h/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_37": {
+    "input": "[[m]]",
+    "label": "/m/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_38": {
+    "input": "[[n]]",
+    "label": "/n/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_39": {
+    "input": "[[N]]",
+    "label": "/ŋ/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_40": {
+    "input": "[[l]]",
+    "label": "/l/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_41": {
+    "input": "[[r]]",
+    "label": "/r/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_42": {
+    "input": "[[w]]",
+    "label": "/w/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_43": {
+    "input": "[[j]]",
+    "label": "/j/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_44": {
+    "input": "[[ks]]",
+    "label": "/ks/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_45": {
+    "input": "[[kw]]",
+    "label": "/kw/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_46": {
+    "input": "[[ju:]]",
+    "label": "/juː/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_47": {
+    "input": "[[gz]]",
+    "label": "/ɡz/",
+    "voice": "en-gb-x-rp"
+  },
+  "sound_48": {
+    "input": "[[i]]",
+    "label": "/i/",
+    "voice": "en-gb"
+  },
+  "word_see": {
+    "input": "see",
+    "label": "see",
+    "voice": "en-gb-x-rp"
+  },
+  "word_sheep": {
+    "input": "sheep",
+    "label": "sheep",
+    "voice": "en-gb-x-rp"
+  },
+  "word_sit": {
+    "input": "sit",
+    "label": "sit",
+    "voice": "en-gb-x-rp"
+  },
+  "word_fish": {
+    "input": "fish",
+    "label": "fish",
+    "voice": "en-gb-x-rp"
+  },
+  "word_pen": {
+    "input": "pen",
+    "label": "pen",
+    "voice": "en-gb-x-rp"
+  },
+  "word_bed": {
+    "input": "bed",
+    "label": "bed",
+    "voice": "en-gb-x-rp"
+  },
+  "word_cat": {
+    "input": "cat",
+    "label": "cat",
+    "voice": "en-gb-x-rp"
+  },
+  "word_bag": {
+    "input": "bag",
+    "label": "bag",
+    "voice": "en-gb-x-rp"
+  },
+  "word_car": {
+    "input": "car",
+    "label": "car",
+    "voice": "en-gb-x-rp"
+  },
+  "word_park": {
+    "input": "park",
+    "label": "park",
+    "voice": "en-gb-x-rp"
+  },
+  "word_dog": {
+    "input": "dog",
+    "label": "dog",
+    "voice": "en-gb-x-rp"
+  },
+  "word_hot": {
+    "input": "hot",
+    "label": "hot",
+    "voice": "en-gb-x-rp"
+  },
+  "word_ball": {
+    "input": "ball",
+    "label": "ball",
+    "voice": "en-gb-x-rp"
+  },
+  "word_door": {
+    "input": "door",
+    "label": "door",
+    "voice": "en-gb-x-rp"
+  },
+  "word_book": {
+    "input": "book",
+    "label": "book",
+    "voice": "en-gb-x-rp"
+  },
+  "word_foot": {
+    "input": "foot",
+    "label": "foot",
+    "voice": "en-gb-x-rp"
+  },
+  "word_moon": {
+    "input": "moon",
+    "label": "moon",
+    "voice": "en-gb-x-rp"
+  },
+  "word_food": {
+    "input": "food",
+    "label": "food",
+    "voice": "en-gb-x-rp"
+  },
+  "word_cup": {
+    "input": "cup",
+    "label": "cup",
+    "voice": "en-gb-x-rp"
+  },
+  "word_sun": {
+    "input": "sun",
+    "label": "sun",
+    "voice": "en-gb-x-rp"
+  },
+  "word_bird": {
+    "input": "bird",
+    "label": "bird",
+    "voice": "en-gb-x-rp"
+  },
+  "word_girl": {
+    "input": "girl",
+    "label": "girl",
+    "voice": "en-gb-x-rp"
+  },
+  "word_about": {
+    "input": "[[@b'aUt]]",
+    "label": "about",
+    "voice": "en-gb"
+  },
+  "word_banana": {
+    "input": "[[b@n'A:n@]]",
+    "label": "banana",
+    "voice": "en-gb"
+  },
+  "word_cake": {
+    "input": "cake",
+    "label": "cake",
+    "voice": "en-gb-x-rp"
+  },
+  "word_rain": {
+    "input": "rain",
+    "label": "rain",
+    "voice": "en-gb-x-rp"
+  },
+  "word_bike": {
+    "input": "bike",
+    "label": "bike",
+    "voice": "en-gb-x-rp"
+  },
+  "word_five": {
+    "input": "five",
+    "label": "five",
+    "voice": "en-gb-x-rp"
+  },
+  "word_boy": {
+    "input": "boy",
+    "label": "boy",
+    "voice": "en-gb-x-rp"
+  },
+  "word_toy": {
+    "input": "toy",
+    "label": "toy",
+    "voice": "en-gb-x-rp"
+  },
+  "word_go": {
+    "input": "go",
+    "label": "go",
+    "voice": "en-gb-x-rp"
+  },
+  "word_boat": {
+    "input": "boat",
+    "label": "boat",
+    "voice": "en-gb-x-rp"
+  },
+  "word_cow": {
+    "input": "cow",
+    "label": "cow",
+    "voice": "en-gb-x-rp"
+  },
+  "word_house": {
+    "input": "house",
+    "label": "house",
+    "voice": "en-gb-x-rp"
+  },
+  "word_ear": {
+    "input": "ear",
+    "label": "ear",
+    "voice": "en-gb-x-rp"
+  },
+  "word_near": {
+    "input": "near",
+    "label": "near",
+    "voice": "en-gb-x-rp"
+  },
+  "word_hair": {
+    "input": "hair",
+    "label": "hair",
+    "voice": "en-gb-x-rp"
+  },
+  "word_chair": {
+    "input": "chair",
+    "label": "chair",
+    "voice": "en-gb-x-rp"
+  },
+  "word_tour": {
+    "input": "tour",
+    "label": "tour",
+    "voice": "en-gb"
+  },
+  "word_pure": {
+    "input": "pure",
+    "label": "pure",
+    "voice": "en-gb"
+  },
+  "word_cap": {
+    "input": "cap",
+    "label": "cap",
+    "voice": "en-gb-x-rp"
+  },
+  "word_bus": {
+    "input": "bus",
+    "label": "bus",
+    "voice": "en-gb-x-rp"
+  },
+  "word_ten": {
+    "input": "ten",
+    "label": "ten",
+    "voice": "en-gb-x-rp"
+  },
+  "word_red": {
+    "input": "red",
+    "label": "red",
+    "voice": "en-gb-x-rp"
+  },
+  "word_kite": {
+    "input": "kite",
+    "label": "kite",
+    "voice": "en-gb-x-rp"
+  },
+  "word_goat": {
+    "input": "goat",
+    "label": "goat",
+    "voice": "en-gb-x-rp"
+  },
+  "word_fan": {
+    "input": "fan",
+    "label": "fan",
+    "voice": "en-gb-x-rp"
+  },
+  "word_van": {
+    "input": "van",
+    "label": "van",
+    "voice": "en-gb-x-rp"
+  },
+  "word_zoo": {
+    "input": "zoo",
+    "label": "zoo",
+    "voice": "en-gb-x-rp"
+  },
+  "word_nose": {
+    "input": "nose",
+    "label": "nose",
+    "voice": "en-gb-x-rp"
+  },
+  "word_thin": {
+    "input": "thin",
+    "label": "thin",
+    "voice": "en-gb-x-rp"
+  },
+  "word_three": {
+    "input": "three",
+    "label": "three",
+    "voice": "en-gb-x-rp"
+  },
+  "word_this": {
+    "input": "this",
+    "label": "this",
+    "voice": "en-gb-x-rp"
+  },
+  "word_that": {
+    "input": "that",
+    "label": "that",
+    "voice": "en-gb-x-rp"
+  },
+  "word_ship": {
+    "input": "ship",
+    "label": "ship",
+    "voice": "en-gb-x-rp"
+  },
+  "word_shop": {
+    "input": "shop",
+    "label": "shop",
+    "voice": "en-gb-x-rp"
+  },
+  "word_vision": {
+    "input": "vision",
+    "label": "vision",
+    "voice": "en-gb-x-rp"
+  },
+  "word_measure": {
+    "input": "measure",
+    "label": "measure",
+    "voice": "en-gb"
+  },
+  "word_cheese": {
+    "input": "cheese",
+    "label": "cheese",
+    "voice": "en-gb-x-rp"
+  },
+  "word_jam": {
+    "input": "jam",
+    "label": "jam",
+    "voice": "en-gb-x-rp"
+  },
+  "word_juice": {
+    "input": "juice",
+    "label": "juice",
+    "voice": "en-gb-x-rp"
+  },
+  "word_hat": {
+    "input": "hat",
+    "label": "hat",
+    "voice": "en-gb-x-rp"
+  },
+  "word_hen": {
+    "input": "hen",
+    "label": "hen",
+    "voice": "en-gb-x-rp"
+  },
+  "word_map": {
+    "input": "map",
+    "label": "map",
+    "voice": "en-gb-x-rp"
+  },
+  "word_milk": {
+    "input": "milk",
+    "label": "milk",
+    "voice": "en-gb-x-rp"
+  },
+  "word_net": {
+    "input": "net",
+    "label": "net",
+    "voice": "en-gb-x-rp"
+  },
+  "word_sing": {
+    "input": "sing",
+    "label": "sing",
+    "voice": "en-gb-x-rp"
+  },
+  "word_ring": {
+    "input": "ring",
+    "label": "ring",
+    "voice": "en-gb-x-rp"
+  },
+  "word_leg": {
+    "input": "leg",
+    "label": "leg",
+    "voice": "en-gb-x-rp"
+  },
+  "word_rabbit": {
+    "input": "rabbit",
+    "label": "rabbit",
+    "voice": "en-gb-x-rp"
+  },
+  "word_wet": {
+    "input": "wet",
+    "label": "wet",
+    "voice": "en-gb-x-rp"
+  },
+  "word_win": {
+    "input": "win",
+    "label": "win",
+    "voice": "en-gb-x-rp"
+  },
+  "word_yes": {
+    "input": "yes",
+    "label": "yes",
+    "voice": "en-gb-x-rp"
+  },
+  "word_yellow": {
+    "input": "yellow",
+    "label": "yellow",
+    "voice": "en-gb-x-rp"
+  },
+  "letter_a": {
+    "input": "[[eI]]",
+    "label": "A",
+    "voice": "en-gb-x-rp"
+  },
+  "word_apple": {
+    "input": "apple",
+    "label": "apple",
+    "voice": "en-gb-x-rp"
+  },
+  "word_father": {
+    "input": "father",
+    "label": "father",
+    "voice": "en-gb"
+  },
+  "word_want": {
+    "input": "want",
+    "label": "want",
+    "voice": "en-gb-x-rp"
+  },
+  "word_all": {
+    "input": "all",
+    "label": "all",
+    "voice": "en-gb-x-rp"
+  },
+  "letter_b": {
+    "input": "[[bi:]]",
+    "label": "B",
+    "voice": "en-gb-x-rp"
+  },
+  "word_thumb": {
+    "input": "thumb",
+    "label": "thumb",
+    "voice": "en-gb-x-rp"
+  },
+  "letter_c": {
+    "input": "[[si:]]",
+    "label": "C",
+    "voice": "en-gb-x-rp"
+  },
+  "word_city": {
+    "input": "city",
+    "label": "city",
+    "voice": "en-gb"
+  },
+  "word_cent": {
+    "input": "cent",
+    "label": "cent",
+    "voice": "en-gb-x-rp"
+  },
+  "letter_d": {
+    "input": "[[di:]]",
+    "label": "D",
+    "voice": "en-gb-x-rp"
+  },
+  "word_dad": {
+    "input": "dad",
+    "label": "dad",
+    "voice": "en-gb-x-rp"
+  },
+  "letter_e": {
+    "input": "[[i:]]",
+    "label": "E",
+    "voice": "en-gb-x-rp"
+  },
+  "word_egg": {
+    "input": "egg",
+    "label": "egg",
+    "voice": "en-gb-x-rp"
+  },
+  "word_me": {
+    "input": "me",
+    "label": "me",
+    "voice": "en-gb-x-rp"
+  },
+  "word_open": {
+    "input": "open",
+    "label": "open",
+    "voice": "en-gb-x-rp"
+  },
+  "word_name": {
+    "input": "name",
+    "label": "name",
+    "voice": "en-gb-x-rp"
+  },
+  "letter_f": {
+    "input": "[[Ef]]",
+    "label": "F",
+    "voice": "en-gb-x-rp"
+  },
+  "word_of": {
+    "input": "of",
+    "label": "of",
+    "voice": "en-gb-x-rp"
+  },
+  "letter_g": {
+    "input": "[[dZi:]]",
+    "label": "G",
+    "voice": "en-gb-x-rp"
+  },
+  "word_gum": {
+    "input": "gum",
+    "label": "gum",
+    "voice": "en-gb-x-rp"
+  },
+  "word_gem": {
+    "input": "gem",
+    "label": "gem",
+    "voice": "en-gb-x-rp"
+  },
+  "word_giant": {
+    "input": "giant",
+    "label": "giant",
+    "voice": "en-gb-x-rp"
+  },
+  "letter_h": {
+    "input": "[[eItS]]",
+    "label": "H",
+    "voice": "en-gb-x-rp"
+  },
+  "word_hour": {
+    "input": "hour",
+    "label": "hour",
+    "voice": "en-gb"
+  },
+  "letter_i": {
+    "input": "[[aI]]",
+    "label": "I",
+    "voice": "en-gb-x-rp"
+  },
+  "word_pig": {
+    "input": "pig",
+    "label": "pig",
+    "voice": "en-gb-x-rp"
+  },
+  "word_police": {
+    "input": "police",
+    "label": "police",
+    "voice": "en-gb-x-rp"
+  },
+  "word_pencil": {
+    "input": "pencil",
+    "label": "pencil",
+    "voice": "en-gb-x-rp"
+  },
+  "letter_j": {
+    "input": "[[dZeI]]",
+    "label": "J",
+    "voice": "en-gb-x-rp"
+  },
+  "word_jet": {
+    "input": "jet",
+    "label": "jet",
+    "voice": "en-gb-x-rp"
+  },
+  "letter_k": {
+    "input": "[[keI]]",
+    "label": "K",
+    "voice": "en-gb-x-rp"
+  },
+  "word_kid": {
+    "input": "kid",
+    "label": "kid",
+    "voice": "en-gb-x-rp"
+  },
+  "word_kit": {
+    "input": "kit",
+    "label": "kit",
+    "voice": "en-gb-x-rp"
+  },
+  "word_knee": {
+    "input": "knee",
+    "label": "knee",
+    "voice": "en-gb-x-rp"
+  },
+  "letter_l": {
+    "input": "[[El]]",
+    "label": "L",
+    "voice": "en-gb-x-rp"
+  },
+  "word_lip": {
+    "input": "lip",
+    "label": "lip",
+    "voice": "en-gb-x-rp"
+  },
+  "word_walk": {
+    "input": "walk",
+    "label": "walk",
+    "voice": "en-gb-x-rp"
+  },
+  "letter_m": {
+    "input": "[[Em]]",
+    "label": "M",
+    "voice": "en-gb-x-rp"
+  },
+  "word_man": {
+    "input": "man",
+    "label": "man",
+    "voice": "en-gb-x-rp"
+  },
+  "letter_n": {
+    "input": "[[En]]",
+    "label": "N",
+    "voice": "en-gb-x-rp"
+  },
+  "word_nap": {
+    "input": "nap",
+    "label": "nap",
+    "voice": "en-gb-x-rp"
+  },
+  "word_think": {
+    "input": "think",
+    "label": "think",
+    "voice": "en-gb-x-rp"
+  },
+  "letter_o": {
+    "input": "[[oU]]",
+    "label": "O",
+    "voice": "en-gb-x-rp"
+  },
+  "word_home": {
+    "input": "home",
+    "label": "home",
+    "voice": "en-gb-x-rp"
+  },
+  "word_son": {
+    "input": "son",
+    "label": "son",
+    "voice": "en-gb-x-rp"
+  },
+  "word_do": {
+    "input": "do",
+    "label": "do",
+    "voice": "en-gb-x-rp"
+  },
+  "word_woman": {
+    "input": "woman",
+    "label": "woman",
+    "voice": "en-gb-x-rp"
+  },
+  "word_lemon": {
+    "input": "lemon",
+    "label": "lemon",
+    "voice": "en-gb-x-rp"
+  },
+  "letter_p": {
+    "input": "[[pi:]]",
+    "label": "P",
+    "voice": "en-gb-x-rp"
+  },
+  "letter_q": {
+    "input": "[[kju:]]",
+    "label": "Q",
+    "voice": "en-gb-x-rp"
+  },
+  "word_queen": {
+    "input": "queen",
+    "label": "queen",
+    "voice": "en-gb-x-rp"
+  },
+  "word_quiz": {
+    "input": "quiz",
+    "label": "quiz",
+    "voice": "en-gb-x-rp"
+  },
+  "word_unique": {
+    "input": "unique",
+    "label": "unique",
+    "voice": "en-gb-x-rp"
+  },
+  "letter_r": {
+    "input": "[[A:]]",
+    "label": "R",
+    "voice": "en-gb-x-rp"
+  },
+  "word_run": {
+    "input": "run",
+    "label": "run",
+    "voice": "en-gb-x-rp"
+  },
+  "letter_s": {
+    "input": "[[Es]]",
+    "label": "S",
+    "voice": "en-gb-x-rp"
+  },
+  "word_is": {
+    "input": "is",
+    "label": "is",
+    "voice": "en-gb-x-rp"
+  },
+  "word_sugar": {
+    "input": "sugar",
+    "label": "sugar",
+    "voice": "en-gb"
+  },
+  "letter_t": {
+    "input": "[[ti:]]",
+    "label": "T",
+    "voice": "en-gb-x-rp"
+  },
+  "word_top": {
+    "input": "top",
+    "label": "top",
+    "voice": "en-gb-x-rp"
+  },
+  "letter_u": {
+    "input": "[[ju:]]",
+    "label": "U",
+    "voice": "en-gb-x-rp"
+  },
+  "word_cute": {
+    "input": "cute",
+    "label": "cute",
+    "voice": "en-gb-x-rp"
+  },
+  "word_rule": {
+    "input": "rule",
+    "label": "rule",
+    "voice": "en-gb-x-rp"
+  },
+  "word_put": {
+    "input": "put",
+    "label": "put",
+    "voice": "en-gb-x-rp"
+  },
+  "word_support": {
+    "input": "support",
+    "label": "support",
+    "voice": "en-gb-x-rp"
+  },
+  "letter_v": {
+    "input": "[[vi:]]",
+    "label": "V",
+    "voice": "en-gb-x-rp"
+  },
+  "word_vet": {
+    "input": "vet",
+    "label": "vet",
+    "voice": "en-gb-x-rp"
+  },
+  "letter_w": {
+    "input": "[[d'Vb@lju:]]",
+    "label": "W",
+    "voice": "en-gb-x-rp"
+  },
+  "word_write": {
+    "input": "write",
+    "label": "write",
+    "voice": "en-gb-x-rp"
+  },
+  "letter_x": {
+    "input": "[[Eks]]",
+    "label": "X",
+    "voice": "en-gb-x-rp"
+  },
+  "word_box": {
+    "input": "box",
+    "label": "box",
+    "voice": "en-gb-x-rp"
+  },
+  "word_fox": {
+    "input": "fox",
+    "label": "fox",
+    "voice": "en-gb-x-rp"
+  },
+  "word_exam": {
+    "input": "exam",
+    "label": "exam",
+    "voice": "en-gb-x-rp"
+  },
+  "word_xylophone": {
+    "input": "xylophone",
+    "label": "xylophone",
+    "voice": "en-gb-x-rp"
+  },
+  "letter_y": {
+    "input": "[[waI]]",
+    "label": "Y",
+    "voice": "en-gb-x-rp"
+  },
+  "word_my": {
+    "input": "my",
+    "label": "my",
+    "voice": "en-gb-x-rp"
+  },
+  "word_gym": {
+    "input": "gym",
+    "label": "gym",
+    "voice": "en-gb-x-rp"
+  },
+  "word_happy": {
+    "input": "happy",
+    "label": "happy",
+    "voice": "en-us"
+  },
+  "letter_z": {
+    "input": "[[zEd]]",
+    "label": "Z",
+    "voice": "en-gb-x-rp"
+  },
+  "word_zip": {
+    "input": "zip",
+    "label": "zip",
+    "voice": "en-gb-x-rp"
+  },
+  "word_cart": {
+    "input": "cart",
+    "label": "cart",
+    "voice": "en-gb-x-rp"
+  }
+}

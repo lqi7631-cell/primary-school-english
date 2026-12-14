@@ -1,0 +1,17 @@
+**/build/
+**/dist/
+**/signing/
+**/.gradle/
+**/local.properties
+**/.idea/
+*.jks
+*.keystore
+*.apk
+*.idsig
+*.log
+*.iml
+*.p12
+*.pem
+*.key
+.env
+_english-study-sdk/

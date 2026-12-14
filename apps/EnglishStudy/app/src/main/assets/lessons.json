@@ -1,0 +1,2250 @@
+{
+  "accent": "英式英语",
+  "letters": [
+    {
+      "upper": "A",
+      "lower": "a",
+      "nameIpa": "/eɪ/",
+      "variants": [
+        {
+          "ipa": "/æ/",
+          "primary": true,
+          "words": [
+            {
+              "text": "cat",
+              "ipa": "/kæt/",
+              "meaning": "猫",
+              "audio": "word_cat"
+            },
+            {
+              "text": "apple",
+              "ipa": "/ˈæpəl/",
+              "meaning": "苹果",
+              "audio": "word_apple"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_3"
+        },
+        {
+          "ipa": "/eɪ/",
+          "primary": false,
+          "words": [
+            {
+              "text": "cake",
+              "ipa": "/keɪk/",
+              "meaning": "蛋糕",
+              "audio": "word_cake"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_12"
+        },
+        {
+          "ipa": "/ɑː/",
+          "primary": false,
+          "words": [
+            {
+              "text": "father",
+              "ipa": "/ˈfɑːðə/",
+              "meaning": "爸爸",
+              "audio": "word_father"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_4"
+        },
+        {
+          "ipa": "/ɒ/",
+          "primary": false,
+          "words": [
+            {
+              "text": "want",
+              "ipa": "/wɒnt/",
+              "meaning": "想要",
+              "audio": "word_want"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_5"
+        },
+        {
+          "ipa": "/ə/",
+          "primary": false,
+          "words": [
+            {
+              "text": "about",
+              "ipa": "/əˈbaʊt/",
+              "meaning": "关于",
+              "audio": "word_about"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_11"
+        },
+        {
+          "ipa": "/ɔː/",
+          "primary": false,
+          "words": [
+            {
+              "text": "all",
+              "ipa": "/ɔːl/",
+              "meaning": "全部",
+              "audio": "word_all"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_6"
+        }
+      ],
+      "nameAudio": "letter_a"
+    },
+    {
+      "upper": "B",
+      "lower": "b",
+      "nameIpa": "/biː/",
+      "variants": [
+        {
+          "ipa": "/b/",
+          "primary": true,
+          "words": [
+            {
+              "text": "bag",
+              "ipa": "/bæɡ/",
+              "meaning": "包",
+              "audio": "word_bag"
+            },
+            {
+              "text": "bed",
+              "ipa": "/bed/",
+              "meaning": "床",
+              "audio": "word_bed"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_21"
+        },
+        {
+          "ipa": "不发音",
+          "primary": false,
+          "words": [
+            {
+              "text": "thumb",
+              "ipa": "/θʌm/",
+              "meaning": "拇指（b 不发音）",
+              "audio": "word_thumb"
+            }
+          ],
+          "note": "特殊情况",
+          "silent": true,
+          "audio": ""
+        }
+      ],
+      "nameAudio": "letter_b"
+    },
+    {
+      "upper": "C",
+      "lower": "c",
+      "nameIpa": "/siː/",
+      "variants": [
+        {
+          "ipa": "/k/",
+          "primary": true,
+          "words": [
+            {
+              "text": "cat",
+              "ipa": "/kæt/",
+              "meaning": "猫",
+              "audio": "word_cat"
+            },
+            {
+              "text": "cup",
+              "ipa": "/kʌp/",
+              "meaning": "杯子",
+              "audio": "word_cup"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_24"
+        },
+        {
+          "ipa": "/s/",
+          "primary": false,
+          "words": [
+            {
+              "text": "city",
+              "ipa": "/ˈsɪti/",
+              "meaning": "城市",
+              "audio": "word_city"
+            },
+            {
+              "text": "cent",
+              "ipa": "/sent/",
+              "meaning": "分（常在 e、i、y 前）",
+              "audio": "word_cent"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_28"
+        }
+      ],
+      "nameAudio": "letter_c"
+    },
+    {
+      "upper": "D",
+      "lower": "d",
+      "nameIpa": "/diː/",
+      "variants": [
+        {
+          "ipa": "/d/",
+          "primary": true,
+          "words": [
+            {
+              "text": "dog",
+              "ipa": "/dɒɡ/",
+              "meaning": "狗",
+              "audio": "word_dog"
+            },
+            {
+              "text": "dad",
+              "ipa": "/dæd/",
+              "meaning": "爸爸",
+              "audio": "word_dad"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_23"
+        }
+      ],
+      "nameAudio": "letter_d"
+    },
+    {
+      "upper": "E",
+      "lower": "e",
+      "nameIpa": "/iː/",
+      "variants": [
+        {
+          "ipa": "/e/",
+          "primary": true,
+          "words": [
+            {
+              "text": "pen",
+              "ipa": "/pen/",
+              "meaning": "钢笔",
+              "audio": "word_pen"
+            },
+            {
+              "text": "egg",
+              "ipa": "/eɡ/",
+              "meaning": "鸡蛋",
+              "audio": "word_egg"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_2"
+        },
+        {
+          "ipa": "/iː/",
+          "primary": false,
+          "words": [
+            {
+              "text": "me",
+              "ipa": "/miː/",
+              "meaning": "我",
+              "audio": "word_me"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_0"
+        },
+        {
+          "ipa": "/ə/",
+          "primary": false,
+          "words": [
+            {
+              "text": "open",
+              "ipa": "/ˈəʊpən/",
+              "meaning": "打开",
+              "audio": "word_open"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_11"
+        },
+        {
+          "ipa": "不发音",
+          "primary": false,
+          "words": [
+            {
+              "text": "name",
+              "ipa": "/neɪm/",
+              "meaning": "名字（末尾 e 不单独读）",
+              "audio": "word_name"
+            }
+          ],
+          "note": "特殊情况",
+          "silent": true,
+          "audio": ""
+        }
+      ],
+      "nameAudio": "letter_e"
+    },
+    {
+      "upper": "F",
+      "lower": "f",
+      "nameIpa": "/ef/",
+      "variants": [
+        {
+          "ipa": "/f/",
+          "primary": true,
+          "words": [
+            {
+              "text": "fan",
+              "ipa": "/fæn/",
+              "meaning": "风扇",
+              "audio": "word_fan"
+            },
+            {
+              "text": "fish",
+              "ipa": "/fɪʃ/",
+              "meaning": "鱼",
+              "audio": "word_fish"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_26"
+        },
+        {
+          "ipa": "/v/",
+          "primary": false,
+          "words": [
+            {
+              "text": "of",
+              "ipa": "/ɒv/",
+              "meaning": "……的（特殊高频词，弱读 /əv/）",
+              "audio": "word_of"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_27"
+        }
+      ],
+      "nameAudio": "letter_f"
+    },
+    {
+      "upper": "G",
+      "lower": "g",
+      "nameIpa": "/dʒiː/",
+      "variants": [
+        {
+          "ipa": "/ɡ/",
+          "primary": true,
+          "words": [
+            {
+              "text": "goat",
+              "ipa": "/ɡəʊt/",
+              "meaning": "山羊",
+              "audio": "word_goat"
+            },
+            {
+              "text": "gum",
+              "ipa": "/ɡʌm/",
+              "meaning": "口香糖",
+              "audio": "word_gum"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_25"
+        },
+        {
+          "ipa": "/dʒ/",
+          "primary": false,
+          "words": [
+            {
+              "text": "gem",
+              "ipa": "/dʒem/",
+              "meaning": "宝石",
+              "audio": "word_gem"
+            },
+            {
+              "text": "giant",
+              "ipa": "/ˈdʒaɪənt/",
+              "meaning": "巨人（常在 e、i、y 前，但有 give、get 等例外）",
+              "audio": "word_giant"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_35"
+        }
+      ],
+      "nameAudio": "letter_g"
+    },
+    {
+      "upper": "H",
+      "lower": "h",
+      "nameIpa": "/eɪtʃ/",
+      "variants": [
+        {
+          "ipa": "/h/",
+          "primary": true,
+          "words": [
+            {
+              "text": "hat",
+              "ipa": "/hæt/",
+              "meaning": "帽子",
+              "audio": "word_hat"
+            },
+            {
+              "text": "hen",
+              "ipa": "/hen/",
+              "meaning": "母鸡",
+              "audio": "word_hen"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_36"
+        },
+        {
+          "ipa": "不发音",
+          "primary": false,
+          "words": [
+            {
+              "text": "hour",
+              "ipa": "/aʊə/",
+              "meaning": "小时（h 不发音）",
+              "audio": "word_hour"
+            }
+          ],
+          "note": "特殊情况",
+          "silent": true,
+          "audio": ""
+        }
+      ],
+      "nameAudio": "letter_h"
+    },
+    {
+      "upper": "I",
+      "lower": "i",
+      "nameIpa": "/aɪ/",
+      "variants": [
+        {
+          "ipa": "/ɪ/",
+          "primary": true,
+          "words": [
+            {
+              "text": "sit",
+              "ipa": "/sɪt/",
+              "meaning": "坐",
+              "audio": "word_sit"
+            },
+            {
+              "text": "pig",
+              "ipa": "/pɪɡ/",
+              "meaning": "猪",
+              "audio": "word_pig"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_1"
+        },
+        {
+          "ipa": "/aɪ/",
+          "primary": false,
+          "words": [
+            {
+              "text": "bike",
+              "ipa": "/baɪk/",
+              "meaning": "自行车",
+              "audio": "word_bike"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_13"
+        },
+        {
+          "ipa": "/iː/",
+          "primary": false,
+          "words": [
+            {
+              "text": "police",
+              "ipa": "/pəˈliːs/",
+              "meaning": "警察",
+              "audio": "word_police"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_0"
+        },
+        {
+          "ipa": "/ə/",
+          "primary": false,
+          "words": [
+            {
+              "text": "pencil",
+              "ipa": "/ˈpensəl/",
+              "meaning": "铅笔",
+              "audio": "word_pencil"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_11"
+        }
+      ],
+      "nameAudio": "letter_i"
+    },
+    {
+      "upper": "J",
+      "lower": "j",
+      "nameIpa": "/dʒeɪ/",
+      "variants": [
+        {
+          "ipa": "/dʒ/",
+          "primary": true,
+          "words": [
+            {
+              "text": "jam",
+              "ipa": "/dʒæm/",
+              "meaning": "果酱",
+              "audio": "word_jam"
+            },
+            {
+              "text": "jet",
+              "ipa": "/dʒet/",
+              "meaning": "喷气式飞机",
+              "audio": "word_jet"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_35"
+        }
+      ],
+      "nameAudio": "letter_j"
+    },
+    {
+      "upper": "K",
+      "lower": "k",
+      "nameIpa": "/keɪ/",
+      "variants": [
+        {
+          "ipa": "/k/",
+          "primary": true,
+          "words": [
+            {
+              "text": "kid",
+              "ipa": "/kɪd/",
+              "meaning": "孩子",
+              "audio": "word_kid"
+            },
+            {
+              "text": "kit",
+              "ipa": "/kɪt/",
+              "meaning": "工具包",
+              "audio": "word_kit"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_24"
+        },
+        {
+          "ipa": "不发音",
+          "primary": false,
+          "words": [
+            {
+              "text": "knee",
+              "ipa": "/niː/",
+              "meaning": "膝盖（k 不发音）",
+              "audio": "word_knee"
+            }
+          ],
+          "note": "特殊情况",
+          "silent": true,
+          "audio": ""
+        }
+      ],
+      "nameAudio": "letter_k"
+    },
+    {
+      "upper": "L",
+      "lower": "l",
+      "nameIpa": "/el/",
+      "variants": [
+        {
+          "ipa": "/l/",
+          "primary": true,
+          "words": [
+            {
+              "text": "leg",
+              "ipa": "/leɡ/",
+              "meaning": "腿",
+              "audio": "word_leg"
+            },
+            {
+              "text": "lip",
+              "ipa": "/lɪp/",
+              "meaning": "嘴唇",
+              "audio": "word_lip"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_40"
+        },
+        {
+          "ipa": "不发音",
+          "primary": false,
+          "words": [
+            {
+              "text": "walk",
+              "ipa": "/wɔːk/",
+              "meaning": "走路（l 不发音）",
+              "audio": "word_walk"
+            }
+          ],
+          "note": "特殊情况",
+          "silent": true,
+          "audio": ""
+        }
+      ],
+      "nameAudio": "letter_l"
+    },
+    {
+      "upper": "M",
+      "lower": "m",
+      "nameIpa": "/em/",
+      "variants": [
+        {
+          "ipa": "/m/",
+          "primary": true,
+          "words": [
+            {
+              "text": "map",
+              "ipa": "/mæp/",
+              "meaning": "地图",
+              "audio": "word_map"
+            },
+            {
+              "text": "man",
+              "ipa": "/mæn/",
+              "meaning": "男人",
+              "audio": "word_man"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_37"
+        }
+      ],
+      "nameAudio": "letter_m"
+    },
+    {
+      "upper": "N",
+      "lower": "n",
+      "nameIpa": "/en/",
+      "variants": [
+        {
+          "ipa": "/n/",
+          "primary": true,
+          "words": [
+            {
+              "text": "net",
+              "ipa": "/net/",
+              "meaning": "网",
+              "audio": "word_net"
+            },
+            {
+              "text": "nap",
+              "ipa": "/næp/",
+              "meaning": "小睡",
+              "audio": "word_nap"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_38"
+        },
+        {
+          "ipa": "/ŋ/",
+          "primary": false,
+          "words": [
+            {
+              "text": "think",
+              "ipa": "/θɪŋk/",
+              "meaning": "思考（n 在 k 前常读 /ŋ/）",
+              "audio": "word_think"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_39"
+        }
+      ],
+      "nameAudio": "letter_n"
+    },
+    {
+      "upper": "O",
+      "lower": "o",
+      "nameIpa": "/əʊ/",
+      "variants": [
+        {
+          "ipa": "/ɒ/",
+          "primary": true,
+          "words": [
+            {
+              "text": "hot",
+              "ipa": "/hɒt/",
+              "meaning": "热的",
+              "audio": "word_hot"
+            },
+            {
+              "text": "dog",
+              "ipa": "/dɒɡ/",
+              "meaning": "狗",
+              "audio": "word_dog"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_5"
+        },
+        {
+          "ipa": "/əʊ/",
+          "primary": false,
+          "words": [
+            {
+              "text": "home",
+              "ipa": "/həʊm/",
+              "meaning": "家",
+              "audio": "word_home"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_15"
+        },
+        {
+          "ipa": "/ʌ/",
+          "primary": false,
+          "words": [
+            {
+              "text": "son",
+              "ipa": "/sʌn/",
+              "meaning": "儿子",
+              "audio": "word_son"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_9"
+        },
+        {
+          "ipa": "/uː/",
+          "primary": false,
+          "words": [
+            {
+              "text": "do",
+              "ipa": "/duː/",
+              "meaning": "做",
+              "audio": "word_do"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_8"
+        },
+        {
+          "ipa": "/ʊ/",
+          "primary": false,
+          "words": [
+            {
+              "text": "woman",
+              "ipa": "/ˈwʊmən/",
+              "meaning": "女人",
+              "audio": "word_woman"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_7"
+        },
+        {
+          "ipa": "/ə/",
+          "primary": false,
+          "words": [
+            {
+              "text": "lemon",
+              "ipa": "/ˈlemən/",
+              "meaning": "柠檬",
+              "audio": "word_lemon"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_11"
+        }
+      ],
+      "nameAudio": "letter_o"
+    },
+    {
+      "upper": "P",
+      "lower": "p",
+      "nameIpa": "/piː/",
+      "variants": [
+        {
+          "ipa": "/p/",
+          "primary": true,
+          "words": [
+            {
+              "text": "pen",
+              "ipa": "/pen/",
+              "meaning": "钢笔",
+              "audio": "word_pen"
+            },
+            {
+              "text": "pig",
+              "ipa": "/pɪɡ/",
+              "meaning": "猪",
+              "audio": "word_pig"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_20"
+        }
+      ],
+      "nameAudio": "letter_p"
+    },
+    {
+      "upper": "Q",
+      "lower": "q",
+      "nameIpa": "/kjuː/",
+      "variants": [
+        {
+          "ipa": "/kw/",
+          "primary": true,
+          "words": [
+            {
+              "text": "queen",
+              "ipa": "/kwiːn/",
+              "meaning": "女王",
+              "audio": "word_queen"
+            },
+            {
+              "text": "quiz",
+              "ipa": "/kwɪz/",
+              "meaning": "小测验",
+              "audio": "word_quiz"
+            }
+          ],
+          "note": "q 通常与 u 组成 qu",
+          "silent": false,
+          "audio": "sound_45"
+        },
+        {
+          "ipa": "/k/",
+          "primary": false,
+          "words": [
+            {
+              "text": "unique",
+              "ipa": "/juːˈniːk/",
+              "meaning": "独特的（后学）",
+              "audio": "word_unique"
+            }
+          ],
+          "note": "q 通常与 u 组成 qu",
+          "silent": false,
+          "audio": "sound_24"
+        }
+      ],
+      "nameAudio": "letter_q"
+    },
+    {
+      "upper": "R",
+      "lower": "r",
+      "nameIpa": "/ɑː/",
+      "variants": [
+        {
+          "ipa": "/r/",
+          "primary": true,
+          "words": [
+            {
+              "text": "red",
+              "ipa": "/red/",
+              "meaning": "红色",
+              "audio": "word_red"
+            },
+            {
+              "text": "run",
+              "ipa": "/rʌn/",
+              "meaning": "跑",
+              "audio": "word_run"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_41"
+        },
+        {
+          "ipa": "不发音",
+          "primary": false,
+          "words": [
+            {
+              "text": "car",
+              "ipa": "/kɑː/",
+              "meaning": "汽车（英式词末 r 通常不发音）",
+              "audio": "word_car"
+            }
+          ],
+          "note": "特殊情况",
+          "silent": true,
+          "audio": ""
+        }
+      ],
+      "nameAudio": "letter_r"
+    },
+    {
+      "upper": "S",
+      "lower": "s",
+      "nameIpa": "/es/",
+      "variants": [
+        {
+          "ipa": "/s/",
+          "primary": true,
+          "words": [
+            {
+              "text": "sun",
+              "ipa": "/sʌn/",
+              "meaning": "太阳",
+              "audio": "word_sun"
+            },
+            {
+              "text": "sit",
+              "ipa": "/sɪt/",
+              "meaning": "坐",
+              "audio": "word_sit"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_28"
+        },
+        {
+          "ipa": "/z/",
+          "primary": false,
+          "words": [
+            {
+              "text": "is",
+              "ipa": "/ɪz/",
+              "meaning": "是",
+              "audio": "word_is"
+            },
+            {
+              "text": "nose",
+              "ipa": "/nəʊz/",
+              "meaning": "鼻子",
+              "audio": "word_nose"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_29"
+        },
+        {
+          "ipa": "/ʃ/",
+          "primary": false,
+          "words": [
+            {
+              "text": "sugar",
+              "ipa": "/ˈʃʊɡə/",
+              "meaning": "糖",
+              "audio": "word_sugar"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_32"
+        },
+        {
+          "ipa": "/ʒ/",
+          "primary": false,
+          "words": [
+            {
+              "text": "vision",
+              "ipa": "/ˈvɪʒən/",
+              "meaning": "视力（后两种后学）",
+              "audio": "word_vision"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_33"
+        }
+      ],
+      "nameAudio": "letter_s"
+    },
+    {
+      "upper": "T",
+      "lower": "t",
+      "nameIpa": "/tiː/",
+      "variants": [
+        {
+          "ipa": "/t/",
+          "primary": true,
+          "words": [
+            {
+              "text": "ten",
+              "ipa": "/ten/",
+              "meaning": "十",
+              "audio": "word_ten"
+            },
+            {
+              "text": "top",
+              "ipa": "/tɒp/",
+              "meaning": "顶部",
+              "audio": "word_top"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_22"
+        }
+      ],
+      "nameAudio": "letter_t"
+    },
+    {
+      "upper": "U",
+      "lower": "u",
+      "nameIpa": "/juː/",
+      "variants": [
+        {
+          "ipa": "/ʌ/",
+          "primary": true,
+          "words": [
+            {
+              "text": "cup",
+              "ipa": "/kʌp/",
+              "meaning": "杯子",
+              "audio": "word_cup"
+            },
+            {
+              "text": "sun",
+              "ipa": "/sʌn/",
+              "meaning": "太阳",
+              "audio": "word_sun"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_9"
+        },
+        {
+          "ipa": "/juː/",
+          "primary": false,
+          "words": [
+            {
+              "text": "cute",
+              "ipa": "/kjuːt/",
+              "meaning": "可爱的",
+              "audio": "word_cute"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_46"
+        },
+        {
+          "ipa": "/uː/",
+          "primary": false,
+          "words": [
+            {
+              "text": "rule",
+              "ipa": "/ruːl/",
+              "meaning": "规则",
+              "audio": "word_rule"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_8"
+        },
+        {
+          "ipa": "/ʊ/",
+          "primary": false,
+          "words": [
+            {
+              "text": "put",
+              "ipa": "/pʊt/",
+              "meaning": "放",
+              "audio": "word_put"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_7"
+        },
+        {
+          "ipa": "/ə/",
+          "primary": false,
+          "words": [
+            {
+              "text": "support",
+              "ipa": "/səˈpɔːt/",
+              "meaning": "支持",
+              "audio": "word_support"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_11"
+        }
+      ],
+      "nameAudio": "letter_u"
+    },
+    {
+      "upper": "V",
+      "lower": "v",
+      "nameIpa": "/viː/",
+      "variants": [
+        {
+          "ipa": "/v/",
+          "primary": true,
+          "words": [
+            {
+              "text": "van",
+              "ipa": "/væn/",
+              "meaning": "小货车",
+              "audio": "word_van"
+            },
+            {
+              "text": "vet",
+              "ipa": "/vet/",
+              "meaning": "兽医",
+              "audio": "word_vet"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_27"
+        }
+      ],
+      "nameAudio": "letter_v"
+    },
+    {
+      "upper": "W",
+      "lower": "w",
+      "nameIpa": "/ˈdʌbəljuː/",
+      "variants": [
+        {
+          "ipa": "/w/",
+          "primary": true,
+          "words": [
+            {
+              "text": "wet",
+              "ipa": "/wet/",
+              "meaning": "湿的",
+              "audio": "word_wet"
+            },
+            {
+              "text": "win",
+              "ipa": "/wɪn/",
+              "meaning": "赢",
+              "audio": "word_win"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_42"
+        },
+        {
+          "ipa": "不发音",
+          "primary": false,
+          "words": [
+            {
+              "text": "write",
+              "ipa": "/raɪt/",
+              "meaning": "写（w 不发音）",
+              "audio": "word_write"
+            }
+          ],
+          "note": "特殊情况",
+          "silent": true,
+          "audio": ""
+        }
+      ],
+      "nameAudio": "letter_w"
+    },
+    {
+      "upper": "X",
+      "lower": "x",
+      "nameIpa": "/eks/",
+      "variants": [
+        {
+          "ipa": "/ks/",
+          "primary": true,
+          "words": [
+            {
+              "text": "box",
+              "ipa": "/bɒks/",
+              "meaning": "盒子",
+              "audio": "word_box"
+            },
+            {
+              "text": "fox",
+              "ipa": "/fɒks/",
+              "meaning": "狐狸",
+              "audio": "word_fox"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_44"
+        },
+        {
+          "ipa": "/ɡz/",
+          "primary": false,
+          "words": [
+            {
+              "text": "exam",
+              "ipa": "/ɪɡˈzæm/",
+              "meaning": "考试",
+              "audio": "word_exam"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_47"
+        },
+        {
+          "ipa": "/z/",
+          "primary": false,
+          "words": [
+            {
+              "text": "xylophone",
+              "ipa": "/ˈzaɪləfəʊn/",
+              "meaning": "木琴",
+              "audio": "word_xylophone"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_29"
+        }
+      ],
+      "nameAudio": "letter_x"
+    },
+    {
+      "upper": "Y",
+      "lower": "y",
+      "nameIpa": "/waɪ/",
+      "variants": [
+        {
+          "ipa": "/j/",
+          "primary": true,
+          "words": [
+            {
+              "text": "yes",
+              "ipa": "/jes/",
+              "meaning": "是",
+              "audio": "word_yes"
+            },
+            {
+              "text": "yellow",
+              "ipa": "/ˈjeləʊ/",
+              "meaning": "黄色",
+              "audio": "word_yellow"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_43"
+        },
+        {
+          "ipa": "/aɪ/",
+          "primary": false,
+          "words": [
+            {
+              "text": "my",
+              "ipa": "/maɪ/",
+              "meaning": "我的",
+              "audio": "word_my"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_13"
+        },
+        {
+          "ipa": "/ɪ/",
+          "primary": false,
+          "words": [
+            {
+              "text": "gym",
+              "ipa": "/dʒɪm/",
+              "meaning": "健身房",
+              "audio": "word_gym"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_1"
+        },
+        {
+          "ipa": "/i/",
+          "primary": false,
+          "words": [
+            {
+              "text": "happy",
+              "ipa": "/ˈhæpi/",
+              "meaning": "开心的",
+              "audio": "word_happy"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_48"
+        }
+      ],
+      "nameAudio": "letter_y"
+    },
+    {
+      "upper": "Z",
+      "lower": "z",
+      "nameIpa": "/zed/",
+      "variants": [
+        {
+          "ipa": "/z/",
+          "primary": true,
+          "words": [
+            {
+              "text": "zoo",
+              "ipa": "/zuː/",
+              "meaning": "动物园",
+              "audio": "word_zoo"
+            },
+            {
+              "text": "zip",
+              "ipa": "/zɪp/",
+              "meaning": "拉链（美式字母名称为 /ziː/）",
+              "audio": "word_zip"
+            }
+          ],
+          "note": "",
+          "silent": false,
+          "audio": "sound_29"
+        }
+      ],
+      "nameAudio": "letter_z"
+    }
+  ],
+  "phonemes": [
+    {
+      "ipa": "/iː/",
+      "group": "单元音",
+      "tip": "舌位高而靠前，嘴角展",
+      "words": [
+        {
+          "text": "see",
+          "ipa": "/siː/",
+          "meaning": "看",
+          "audio": "word_see"
+        },
+        {
+          "text": "sheep",
+          "ipa": "/ʃiːp/",
+          "meaning": "羊",
+          "audio": "word_sheep"
+        }
+      ],
+      "audio": "sound_0"
+    },
+    {
+      "ipa": "/ɪ/",
+      "group": "单元音",
+      "tip": "比 /iː/ 更放松，较短",
+      "words": [
+        {
+          "text": "sit",
+          "ipa": "/sɪt/",
+          "meaning": "坐",
+          "audio": "word_sit"
+        },
+        {
+          "text": "fish",
+          "ipa": "/fɪʃ/",
+          "meaning": "鱼",
+          "audio": "word_fish"
+        }
+      ],
+      "audio": "sound_1"
+    },
+    {
+      "ipa": "/e/",
+      "group": "单元音",
+      "tip": "嘴型半开，舌靠前",
+      "words": [
+        {
+          "text": "pen",
+          "ipa": "/pen/",
+          "meaning": "钢笔",
+          "audio": "word_pen"
+        },
+        {
+          "text": "bed",
+          "ipa": "/bed/",
+          "meaning": "床",
+          "audio": "word_bed"
+        }
+      ],
+      "audio": "sound_2"
+    },
+    {
+      "ipa": "/æ/",
+      "group": "单元音",
+      "tip": "舌头靠前、下巴打开，嘴角稍向两侧；短而清楚，不要读成舌位靠后的 /ɑː/。听 cat /kæt/ 与 cart /kɑːt/ 的区别。",
+      "words": [
+        {
+          "text": "cat",
+          "ipa": "/kæt/",
+          "meaning": "猫",
+          "audio": "word_cat"
+        },
+        {
+          "text": "bag",
+          "ipa": "/bæɡ/",
+          "meaning": "包",
+          "audio": "word_bag"
+        }
+      ],
+      "audio": "sound_3"
+    },
+    {
+      "ipa": "/ɑː/",
+      "group": "单元音",
+      "tip": "嘴张开、舌身靠后，发较长的元音。和 /æ/ 区分：cat 是猫，cart 是手推车。",
+      "words": [
+        {
+          "text": "car",
+          "ipa": "/kɑː/",
+          "meaning": "汽车",
+          "audio": "word_car"
+        },
+        {
+          "text": "park",
+          "ipa": "/pɑːk/",
+          "meaning": "公园",
+          "audio": "word_park"
+        },
+        {
+          "text": "cart",
+          "ipa": "/kɑːt/",
+          "meaning": "手推车",
+          "audio": "word_cart"
+        }
+      ],
+      "audio": "sound_4"
+    },
+    {
+      "ipa": "/ɒ/",
+      "group": "单元音",
+      "tip": "舌靠后，嘴略圆，短促",
+      "words": [
+        {
+          "text": "dog",
+          "ipa": "/dɒɡ/",
+          "meaning": "狗",
+          "audio": "word_dog"
+        },
+        {
+          "text": "hot",
+          "ipa": "/hɒt/",
+          "meaning": "热的",
+          "audio": "word_hot"
+        }
+      ],
+      "audio": "sound_5"
+    },
+    {
+      "ipa": "/ɔː/",
+      "group": "单元音",
+      "tip": "后舌元音，圆唇",
+      "words": [
+        {
+          "text": "ball",
+          "ipa": "/bɔːl/",
+          "meaning": "球",
+          "audio": "word_ball"
+        },
+        {
+          "text": "door",
+          "ipa": "/dɔː/",
+          "meaning": "门",
+          "audio": "word_door"
+        }
+      ],
+      "audio": "sound_6"
+    },
+    {
+      "ipa": "/ʊ/",
+      "group": "单元音",
+      "tip": "嘴稍圆，舌与嘴唇放松",
+      "words": [
+        {
+          "text": "book",
+          "ipa": "/bʊk/",
+          "meaning": "书",
+          "audio": "word_book"
+        },
+        {
+          "text": "foot",
+          "ipa": "/fʊt/",
+          "meaning": "脚",
+          "audio": "word_foot"
+        }
+      ],
+      "audio": "sound_7"
+    },
+    {
+      "ipa": "/uː/",
+      "group": "单元音",
+      "tip": "舌位高，嘴唇较圆",
+      "words": [
+        {
+          "text": "moon",
+          "ipa": "/muːn/",
+          "meaning": "月亮",
+          "audio": "word_moon"
+        },
+        {
+          "text": "food",
+          "ipa": "/fuːd/",
+          "meaning": "食物",
+          "audio": "word_food"
+        }
+      ],
+      "audio": "sound_8"
+    },
+    {
+      "ipa": "/ʌ/",
+      "group": "单元音",
+      "tip": "嘴自然张开，短音",
+      "words": [
+        {
+          "text": "cup",
+          "ipa": "/kʌp/",
+          "meaning": "杯子",
+          "audio": "word_cup"
+        },
+        {
+          "text": "sun",
+          "ipa": "/sʌn/",
+          "meaning": "太阳",
+          "audio": "word_sun"
+        }
+      ],
+      "audio": "sound_9"
+    },
+    {
+      "ipa": "/ɜː/",
+      "group": "单元音",
+      "tip": "舌居中，嘴唇自然",
+      "words": [
+        {
+          "text": "bird",
+          "ipa": "/bɜːd/",
+          "meaning": "鸟",
+          "audio": "word_bird"
+        },
+        {
+          "text": "girl",
+          "ipa": "/ɡɜːl/",
+          "meaning": "女孩",
+          "audio": "word_girl"
+        }
+      ],
+      "audio": "sound_10"
+    },
+    {
+      "ipa": "/ə/",
+      "group": "单元音",
+      "tip": "最放松的中央元音，多用于非重读音节",
+      "words": [
+        {
+          "text": "about",
+          "ipa": "/əˈbaʊt/",
+          "meaning": "关于",
+          "audio": "word_about"
+        },
+        {
+          "text": "banana",
+          "ipa": "/bəˈnɑːnə/",
+          "meaning": "香蕉",
+          "audio": "word_banana"
+        }
+      ],
+      "audio": "sound_11"
+    },
+    {
+      "ipa": "/eɪ/",
+      "group": "双元音",
+      "tip": "由 /e/ 向 /ɪ/ 滑动",
+      "words": [
+        {
+          "text": "cake",
+          "ipa": "/keɪk/",
+          "meaning": "蛋糕",
+          "audio": "word_cake"
+        },
+        {
+          "text": "rain",
+          "ipa": "/reɪn/",
+          "meaning": "雨",
+          "audio": "word_rain"
+        }
+      ],
+      "audio": "sound_12"
+    },
+    {
+      "ipa": "/aɪ/",
+      "group": "双元音",
+      "tip": "由较开口位置向 /ɪ/ 滑动",
+      "words": [
+        {
+          "text": "bike",
+          "ipa": "/baɪk/",
+          "meaning": "自行车",
+          "audio": "word_bike"
+        },
+        {
+          "text": "five",
+          "ipa": "/faɪv/",
+          "meaning": "五",
+          "audio": "word_five"
+        }
+      ],
+      "audio": "sound_13"
+    },
+    {
+      "ipa": "/ɔɪ/",
+      "group": "双元音",
+      "tip": "由圆唇后元音向 /ɪ/ 滑动",
+      "words": [
+        {
+          "text": "boy",
+          "ipa": "/bɔɪ/",
+          "meaning": "男孩",
+          "audio": "word_boy"
+        },
+        {
+          "text": "toy",
+          "ipa": "/tɔɪ/",
+          "meaning": "玩具",
+          "audio": "word_toy"
+        }
+      ],
+      "audio": "sound_14"
+    },
+    {
+      "ipa": "/əʊ/",
+      "group": "双元音",
+      "tip": "从中央位置向较圆唇位置滑动",
+      "words": [
+        {
+          "text": "go",
+          "ipa": "/ɡəʊ/",
+          "meaning": "去",
+          "audio": "word_go"
+        },
+        {
+          "text": "boat",
+          "ipa": "/bəʊt/",
+          "meaning": "船",
+          "audio": "word_boat"
+        }
+      ],
+      "audio": "sound_15"
+    },
+    {
+      "ipa": "/aʊ/",
+      "group": "双元音",
+      "tip": "由较开口位置向 /ʊ/ 滑动",
+      "words": [
+        {
+          "text": "cow",
+          "ipa": "/kaʊ/",
+          "meaning": "牛",
+          "audio": "word_cow"
+        },
+        {
+          "text": "house",
+          "ipa": "/haʊs/",
+          "meaning": "房子",
+          "audio": "word_house"
+        }
+      ],
+      "audio": "sound_16"
+    },
+    {
+      "ipa": "/ɪə/",
+      "group": "双元音",
+      "tip": "从 /ɪ/ 向 /ə/ 滑动",
+      "words": [
+        {
+          "text": "ear",
+          "ipa": "/ɪə/",
+          "meaning": "耳朵",
+          "audio": "word_ear"
+        },
+        {
+          "text": "near",
+          "ipa": "/nɪə/",
+          "meaning": "附近",
+          "audio": "word_near"
+        }
+      ],
+      "audio": "sound_17"
+    },
+    {
+      "ipa": "/eə/",
+      "group": "双元音",
+      "tip": "从 /e/ 向 /ə/ 滑动",
+      "words": [
+        {
+          "text": "hair",
+          "ipa": "/heə/",
+          "meaning": "头发",
+          "audio": "word_hair"
+        },
+        {
+          "text": "chair",
+          "ipa": "/tʃeə/",
+          "meaning": "椅子",
+          "audio": "word_chair"
+        }
+      ],
+      "audio": "sound_18"
+    },
+    {
+      "ipa": "/ʊə/",
+      "group": "双元音",
+      "tip": "从 /ʊ/ 向 /ə/ 滑动",
+      "words": [
+        {
+          "text": "tour",
+          "ipa": "/tʊə/",
+          "meaning": "旅行",
+          "audio": "word_tour"
+        },
+        {
+          "text": "pure",
+          "ipa": "/pjʊə/",
+          "meaning": "纯净的",
+          "audio": "word_pure"
+        }
+      ],
+      "audio": "sound_19"
+    },
+    {
+      "ipa": "/p/",
+      "group": "辅音",
+      "tip": "双唇闭合再放开，清音",
+      "words": [
+        {
+          "text": "pen",
+          "ipa": "/pen/",
+          "meaning": "钢笔",
+          "audio": "word_pen"
+        },
+        {
+          "text": "cap",
+          "ipa": "/kæp/",
+          "meaning": "帽子",
+          "audio": "word_cap"
+        }
+      ],
+      "audio": "sound_20"
+    },
+    {
+      "ipa": "/b/",
+      "group": "辅音",
+      "tip": "双唇闭合再放开，浊音",
+      "words": [
+        {
+          "text": "bag",
+          "ipa": "/bæɡ/",
+          "meaning": "包",
+          "audio": "word_bag"
+        },
+        {
+          "text": "bus",
+          "ipa": "/bʌs/",
+          "meaning": "公交车",
+          "audio": "word_bus"
+        }
+      ],
+      "audio": "sound_21"
+    },
+    {
+      "ipa": "/t/",
+      "group": "辅音",
+      "tip": "舌尖抵上齿龈后松开，清音",
+      "words": [
+        {
+          "text": "ten",
+          "ipa": "/ten/",
+          "meaning": "十",
+          "audio": "word_ten"
+        },
+        {
+          "text": "cat",
+          "ipa": "/kæt/",
+          "meaning": "猫",
+          "audio": "word_cat"
+        }
+      ],
+      "audio": "sound_22"
+    },
+    {
+      "ipa": "/d/",
+      "group": "辅音",
+      "tip": "舌尖抵上齿龈后松开，浊音",
+      "words": [
+        {
+          "text": "dog",
+          "ipa": "/dɒɡ/",
+          "meaning": "狗",
+          "audio": "word_dog"
+        },
+        {
+          "text": "red",
+          "ipa": "/red/",
+          "meaning": "红色",
+          "audio": "word_red"
+        }
+      ],
+      "audio": "sound_23"
+    },
+    {
+      "ipa": "/k/",
+      "group": "辅音",
+      "tip": "舌后部闭合再松开，清音",
+      "words": [
+        {
+          "text": "kite",
+          "ipa": "/kaɪt/",
+          "meaning": "风筝",
+          "audio": "word_kite"
+        },
+        {
+          "text": "book",
+          "ipa": "/bʊk/",
+          "meaning": "书",
+          "audio": "word_book"
+        }
+      ],
+      "audio": "sound_24"
+    },
+    {
+      "ipa": "/ɡ/",
+      "group": "辅音",
+      "tip": "舌后部闭合再松开，浊音",
+      "words": [
+        {
+          "text": "goat",
+          "ipa": "/ɡəʊt/",
+          "meaning": "山羊",
+          "audio": "word_goat"
+        },
+        {
+          "text": "bag",
+          "ipa": "/bæɡ/",
+          "meaning": "包",
+          "audio": "word_bag"
+        }
+      ],
+      "audio": "sound_25"
+    },
+    {
+      "ipa": "/f/",
+      "group": "辅音",
+      "tip": "上牙轻触下唇，送气",
+      "words": [
+        {
+          "text": "fan",
+          "ipa": "/fæn/",
+          "meaning": "风扇",
+          "audio": "word_fan"
+        },
+        {
+          "text": "fish",
+          "ipa": "/fɪʃ/",
+          "meaning": "鱼",
+          "audio": "word_fish"
+        }
+      ],
+      "audio": "sound_26"
+    },
+    {
+      "ipa": "/v/",
+      "group": "辅音",
+      "tip": "上牙轻触下唇，声带振动",
+      "words": [
+        {
+          "text": "van",
+          "ipa": "/væn/",
+          "meaning": "小货车",
+          "audio": "word_van"
+        },
+        {
+          "text": "five",
+          "ipa": "/faɪv/",
+          "meaning": "五",
+          "audio": "word_five"
+        }
+      ],
+      "audio": "sound_27"
+    },
+    {
+      "ipa": "/s/",
+      "group": "辅音",
+      "tip": "舌靠近上齿龈，清擦音",
+      "words": [
+        {
+          "text": "sun",
+          "ipa": "/sʌn/",
+          "meaning": "太阳",
+          "audio": "word_sun"
+        },
+        {
+          "text": "bus",
+          "ipa": "/bʌs/",
+          "meaning": "公交车",
+          "audio": "word_bus"
+        }
+      ],
+      "audio": "sound_28"
+    },
+    {
+      "ipa": "/z/",
+      "group": "辅音",
+      "tip": "与 /s/ 类似，声带振动",
+      "words": [
+        {
+          "text": "zoo",
+          "ipa": "/zuː/",
+          "meaning": "动物园",
+          "audio": "word_zoo"
+        },
+        {
+          "text": "nose",
+          "ipa": "/nəʊz/",
+          "meaning": "鼻子",
+          "audio": "word_nose"
+        }
+      ],
+      "audio": "sound_29"
+    },
+    {
+      "ipa": "/θ/",
+      "group": "辅音",
+      "tip": "舌尖轻触或稍伸出上下牙之间，清音",
+      "words": [
+        {
+          "text": "thin",
+          "ipa": "/θɪn/",
+          "meaning": "瘦的",
+          "audio": "word_thin"
+        },
+        {
+          "text": "three",
+          "ipa": "/θriː/",
+          "meaning": "三",
+          "audio": "word_three"
+        }
+      ],
+      "audio": "sound_30"
+    },
+    {
+      "ipa": "/ð/",
+      "group": "辅音",
+      "tip": "舌尖位置同 /θ/，声带振动",
+      "words": [
+        {
+          "text": "this",
+          "ipa": "/ðɪs/",
+          "meaning": "这个",
+          "audio": "word_this"
+        },
+        {
+          "text": "that",
+          "ipa": "/ðæt/",
+          "meaning": "那个",
+          "audio": "word_that"
+        }
+      ],
+      "audio": "sound_31"
+    },
+    {
+      "ipa": "/ʃ/",
+      "group": "辅音",
+      "tip": "舌靠近齿龈后方，清擦音",
+      "words": [
+        {
+          "text": "ship",
+          "ipa": "/ʃɪp/",
+          "meaning": "船",
+          "audio": "word_ship"
+        },
+        {
+          "text": "shop",
+          "ipa": "/ʃɒp/",
+          "meaning": "商店",
+          "audio": "word_shop"
+        }
+      ],
+      "audio": "sound_32"
+    },
+    {
+      "ipa": "/ʒ/",
+      "group": "辅音",
+      "tip": "与 /ʃ/ 类似，声带振动",
+      "words": [
+        {
+          "text": "vision",
+          "ipa": "/ˈvɪʒən/",
+          "meaning": "视力",
+          "audio": "word_vision"
+        },
+        {
+          "text": "measure",
+          "ipa": "/ˈmeʒə/",
+          "meaning": "测量",
+          "audio": "word_measure"
+        }
+      ],
+      "audio": "sound_33"
+    },
+    {
+      "ipa": "/tʃ/",
+      "group": "辅音",
+      "tip": "先阻塞再形成清擦音",
+      "words": [
+        {
+          "text": "chair",
+          "ipa": "/tʃeə/",
+          "meaning": "椅子",
+          "audio": "word_chair"
+        },
+        {
+          "text": "cheese",
+          "ipa": "/tʃiːz/",
+          "meaning": "奶酪",
+          "audio": "word_cheese"
+        }
+      ],
+      "audio": "sound_34"
+    },
+    {
+      "ipa": "/dʒ/",
+      "group": "辅音",
+      "tip": "先阻塞再形成浊擦音",
+      "words": [
+        {
+          "text": "jam",
+          "ipa": "/dʒæm/",
+          "meaning": "果酱",
+          "audio": "word_jam"
+        },
+        {
+          "text": "juice",
+          "ipa": "/dʒuːs/",
+          "meaning": "果汁",
+          "audio": "word_juice"
+        }
+      ],
+      "audio": "sound_35"
+    },
+    {
+      "ipa": "/h/",
+      "group": "辅音",
+      "tip": "气流从声门通过",
+      "words": [
+        {
+          "text": "hat",
+          "ipa": "/hæt/",
+          "meaning": "帽子",
+          "audio": "word_hat"
+        },
+        {
+          "text": "hen",
+          "ipa": "/hen/",
+          "meaning": "母鸡",
+          "audio": "word_hen"
+        }
+      ],
+      "audio": "sound_36"
+    },
+    {
+      "ipa": "/m/",
+      "group": "辅音",
+      "tip": "闭双唇，鼻腔出气",
+      "words": [
+        {
+          "text": "map",
+          "ipa": "/mæp/",
+          "meaning": "地图",
+          "audio": "word_map"
+        },
+        {
+          "text": "milk",
+          "ipa": "/mɪlk/",
+          "meaning": "牛奶",
+          "audio": "word_milk"
+        }
+      ],
+      "audio": "sound_37"
+    },
+    {
+      "ipa": "/n/",
+      "group": "辅音",
+      "tip": "舌尖抵上齿龈，鼻腔出气",
+      "words": [
+        {
+          "text": "net",
+          "ipa": "/net/",
+          "meaning": "网",
+          "audio": "word_net"
+        },
+        {
+          "text": "sun",
+          "ipa": "/sʌn/",
+          "meaning": "太阳",
+          "audio": "word_sun"
+        }
+      ],
+      "audio": "sound_38"
+    },
+    {
+      "ipa": "/ŋ/",
+      "group": "辅音",
+      "tip": "舌后部抵软腭，鼻腔出气",
+      "words": [
+        {
+          "text": "sing",
+          "ipa": "/sɪŋ/",
+          "meaning": "唱",
+          "audio": "word_sing"
+        },
+        {
+          "text": "ring",
+          "ipa": "/rɪŋ/",
+          "meaning": "戒指",
+          "audio": "word_ring"
+        }
+      ],
+      "audio": "sound_39"
+    },
+    {
+      "ipa": "/l/",
+      "group": "辅音",
+      "tip": "舌尖抵上齿龈，气流从舌侧经过",
+      "words": [
+        {
+          "text": "leg",
+          "ipa": "/leɡ/",
+          "meaning": "腿",
+          "audio": "word_leg"
+        },
+        {
+          "text": "ball",
+          "ipa": "/bɔːl/",
+          "meaning": "球",
+          "audio": "word_ball"
+        }
+      ],
+      "audio": "sound_40"
+    },
+    {
+      "ipa": "/r/",
+      "group": "辅音",
+      "tip": "舌尖靠近齿龈后方，不接触",
+      "words": [
+        {
+          "text": "red",
+          "ipa": "/red/",
+          "meaning": "红色",
+          "audio": "word_red"
+        },
+        {
+          "text": "rabbit",
+          "ipa": "/ˈræbɪt/",
+          "meaning": "兔子",
+          "audio": "word_rabbit"
+        }
+      ],
+      "audio": "sound_41"
+    },
+    {
+      "ipa": "/w/",
+      "group": "辅音",
+      "tip": "嘴唇先圆再展开",
+      "words": [
+        {
+          "text": "wet",
+          "ipa": "/wet/",
+          "meaning": "湿的",
+          "audio": "word_wet"
+        },
+        {
+          "text": "win",
+          "ipa": "/wɪn/",
+          "meaning": "赢",
+          "audio": "word_win"
+        }
+      ],
+      "audio": "sound_42"
+    },
+    {
+      "ipa": "/j/",
+      "group": "辅音",
+      "tip": "舌前部靠近上腭后滑向元音",
+      "words": [
+        {
+          "text": "yes",
+          "ipa": "/jes/",
+          "meaning": "是",
+          "audio": "word_yes"
+        },
+        {
+          "text": "yellow",
+          "ipa": "/ˈjeləʊ/",
+          "meaning": "黄色",
+          "audio": "word_yellow"
+        }
+      ],
+      "audio": "sound_43"
+    }
+  ]
+}
