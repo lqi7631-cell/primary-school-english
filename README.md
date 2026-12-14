@@ -1,25 +1,43 @@
-# 小学英语学习资料库 · Primary School English
+# Primary School English · 小学毕业 CET-4 能力成长项目
 
-面向小学 1–6 年级的家庭自主学习与陪练。目标是逐步形成“听得懂、说得出、能拼读、能阅读、会写句子与短文”的能力，按实际水平而非年级机械推进。本仓库持续收录原创教程、词表、练习、阅读材料和学习工具；不绑定某一教材，不代替学校课程。
+**长期目标：** 以小学毕业时具备大学英语四级（CET-4）所需的综合语言能力为挑战目标。从低年级每日 20–30 分钟开始，随年龄、兴趣与学习效果逐步增加有效练习，形成持续六年的听、说、读、写、语言知识和真实运用能力。
 
-## 学习地图
+项目按照能力进阶实施，不按年龄强行赶进度。学龄儿童不能参加正式 CET-4 笔试；本项目以适龄的语言能力评测和后期四级型自主诊断检验目标，不承诺正式成绩，也不将 CEFR B1/B2 与 CET-4 直接等同。
 
-| 阶段 | 核心目标 | 资料入口 |
+## 总纲与实施顺序
+
+- [六年总体规划](materials/00-roadmap/primary-school-roadmap.md)：毕业目标、科学原则、年级安排、学习时间、词汇与阅读策略。
+- [10 个学习步骤与阶段关卡](materials/00-roadmap/stage-plan.md)：明确每个步骤的先修能力、内容范围、验收与待建设资料。
+- [学习评估与毕业目标验证](materials/00-roadmap/assessment-framework.md)：基线、过程评价、阶段测评和最终诊断。
+- [后续分步实施规范](materials/00-roadmap/implementation-plan.md)：课程、音频、练习、内容结构和 APK 的后续建设顺序及完成定义。
+
+| 步骤 | 能力模块 | 建设状态 |
 |---|---|---|
-| 1–2 年级（或零基础） | 字母大小写、听辨、常用发音、简单拼读 | [8 周英式启蒙教程](materials/01-foundation/8-week-british-phonics.md) |
-| 2–3 年级 | 字母组合、音标辅助、音节与重音、听写 | [拼读专项练习](materials/02-phonics/phonics-practice.md) |
-| 3–4 年级 | 主题词汇、句型、日常交流 | [主题词汇入门](materials/03-vocabulary/starter-themes.md) · [常用句型](materials/04-sentences/core-sentences.md) |
-| 4–6 年级 | 连贯阅读、理解、复述与写作 | [阅读与写作入门](materials/05-reading-writing/starter-reading-writing.md) |
-| 全阶段 | 以实际能力为依据复习，不盲目追求背词量 | [学习路线与记录表](materials/00-roadmap/primary-school-roadmap.md) · [阶段检查](materials/06-review/review-checkpoints.md) |
+| S01 | 听音辨音、26 个大小写字母、字母常用发音、音标查阅启蒙 | 现有教程及 APK 初版，待按新关卡完成课程验收 |
+| S02 | 基础自然拼读、CVC 解码与听音拼写 | 有入门练习样例，待系统化 |
+| S03 | 进阶自然拼读、音节重音、短篇独立阅读 | 有入门练习样例，待系统化 |
+| S04 | A1：生活主题与基础听说读写 | 有主题、句型样例，待开发 |
+| S05 | A2 入门：分级阅读、交流和语篇理解 | 待详细建设 |
+| S06 | A2 巩固：自主阅读、段落与叙事表达 | 有起步阅读样例，待系统化 |
+| S07 | B1 桥梁：多主题阅读、听力与连贯表达 | 待详细建设 |
+| S08 | B1 巩固：理解长语篇、复述、观点和段落写作 | 待详细建设 |
+| S09 | B2 方向：较复杂语篇、信息提取与独立论述 | 待详细建设 |
+| S10 | CET-4 能力桥接、四项综合诊断与毕业复盘 | 待达到相应能力后建设 |
 
-**现有材料：** 已完整收录字母和音标启蒙教程、基础拼读练习、主题词汇与句型、阅读写作起步样例、阶段检查表。后续可逐步补充更完整的分级词表、阅读篇目、语法、听力与测试题库；暂未将这些起步资料宣称为完整 1–6 年级教材。
+## 现有第一模块与学习工具
 
-## 学生端
+**S01 是整个项目的第一步，不是整个小学英语课程。**
 
-[英语小冒险 · Android 源码](apps/EnglishStudy/README.md)：26 个字母大小写学习、常见读音和例词、44 音标、离线点读、左右滑动翻课与学习闯关。安装包见 [Releases](../../releases)。
+- [S01 现有 8 周字母、音标与拼读启蒙教程](materials/01-foundation/8-week-british-phonics.md)：含 S02/S03 的部分预习素材，先完成 S01 关卡。
+- [英语小冒险 Android 源码](apps/EnglishStudy/README.md)：现有 v1.1.0 支持字母大小写、常用发音音标、例词、离线音频和闯关。它目前主要服务 S01。
+- [当前 APK 发布页](https://github.com/lqi7631-cell/primary-school-english/releases)：后续按课程步骤决定是否扩展工具功能。
 
-## 建议使用方式
+## 已有资源池
 
-每天 15–25 分钟：听读 3–5 分钟，重点学习 5–8 分钟，拼读或阅读 5–8 分钟，复习/表达 3–5 分钟。学不会可以多重复几天，不以时间表作为硬性考核。
+[拼读专项练习](materials/02-phonics/phonics-practice.md) · [主题词汇](materials/03-vocabulary/starter-themes.md) · [基础句型](materials/04-sentences/core-sentences.md) · [阅读写作样例](materials/05-reading-writing/starter-reading-writing.md) · [旧版基础检查](materials/06-review/review-checkpoints.md)。
 
-公开参考：[British Council LearnEnglish Kids](https://learnenglishkids.britishcouncil.org/) · [Cambridge Dictionary](https://dictionary.cambridge.org/) · [英国文化教育协会音标图](https://www.teachingenglish.org.uk/sites/teacheng/files/PhonemicCharts.pdf)。其中真人发音及原版教材只提供公开链接，不转载受保护的录音或教材。
+这些资源保持原样并归入对应步骤的素材池，不能据此认定后续阶段已经完成。详细课程、题库、音频、教材与应用扩展将按 S01–S10 的次序交付。
+
+## 公开参考与内容边界
+
+项目参考 [教育部英语课程标准](https://www.moe.gov.cn/srcsite/A26/s8001/202204/t20220420_619921.html)、[Council of Europe CEFR](https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors)、[Cambridge English for Schools](https://www.cambridgeenglish.org/exams-and-tests/qualifications/schools/)、[中国教育考试网 CET 笔试](https://cet.neea.edu.cn/html1/folder/16113/1586-1.htm)。课程材料优先使用原创和许可明确的资源；外部教材、题库及真人录音仅链接官方来源或取得许可后使用。公开仓库不保存真实儿童学习记录、个人信息或签名密钥。

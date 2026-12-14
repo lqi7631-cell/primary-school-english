@@ -1,6 +1,6 @@
 # 英语小冒险 Android 学生端
 
-适合小学低年级，课程以传统英式 IPA 为基准。版本 **v1.1.0**。
+适合小学低年级，课程以传统英式 IPA 为基准。版本 **v1.1.0**。本应用目前属于整个 Primary School English 六年项目的 S01（字母、初始语音与音标启蒙）学习工具，不是完整的六年课程，也不代表学生已达到 S01 全部验收标准。详细计划见 [S01–S10 阶段路线](../../materials/00-roadmap/stage-plan.md)、[六年总纲](../../materials/00-roadmap/primary-school-roadmap.md)。本轮仅更新项目规划，不修改应用功能与安装包。
 
 ## 功能
 
